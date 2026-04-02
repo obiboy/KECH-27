@@ -7,3 +7,5 @@ Builds/
 *.vst3
 *.component
 JuceLibraryCode/
+build/
+build-release/

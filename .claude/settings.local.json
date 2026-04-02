@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmake --build . --target SynthOne_VST3)",
+      "Bash(cmake --build . --target SynthOne_VST3 -- -B)"
+    ]
+  }
+}

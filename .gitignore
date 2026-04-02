@@ -1,0 +1,9 @@
+Builds/
+.vs/
+*.o
+*.obj
+*.exe
+*.dll
+*.vst3
+*.component
+JuceLibraryCode/
